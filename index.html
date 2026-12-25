@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shadow’s LeetCode galaxy</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;height:100vh;overflow:hidden;background:radial-gradient(circle at 50% 50%,#1a1240,#04030c 75%);color:#eeeaff;font:15px/1.5 'Bricolage Grotesque',system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+header,aside{position:fixed;background:#140f2eb3;border:1px solid #ffffff1f;border-radius:16px;backdrop-filter:blur(14px)}
+header{top:16px;left:16px;padding:14px 18px;max-width:min(330px,calc(100% - 32px))}
+h1{margin:0 0 6px;font-size:1.35rem}h2{font-size:1.05rem;margin:0 0 8px}
+#find{background:#1d1645;border:0;border-radius:8px;padding:4px 8px}
+input,select{font:inherit;color:inherit;max-width:100%;margin-top:6px}select{background:#1d1645;border-radius:8px;padding:4px}
+aside{right:16px;top:16px;bottom:16px;width:300px;padding:16px;overflow:auto}
+aside ul{list-style:none;padding:0;margin:0}li{margin:6px 0}a{text-decoration:none}a:hover{text-decoration:underline}
+.Easy{color:#4fd6c0}.Medium{color:#ffc457}.Hard{color:#ff7b8f}
+#diff button{float:none;margin:6px 0}button[aria-pressed=false]{opacity:.35}
+button{font:inherit;background:none;border:1px solid #ffffff40;border-radius:8px;float:right;cursor:pointer}#close{color:#eeeaff}
+@media(max-width:700px){aside{top:auto;left:16px;width:auto;max-height:35vh}}
+</style></head><body>
+<canvas id="c" tabindex="0" aria-label="Rotatable 3D galaxy of solved problems"></canvas>
+<header><h1>Shadow’s LeetCode galaxy</h1>
+<div id="stat">Load your solved.json to begin.</div>
+<input type="file" id="file" accept=".json" aria-label="Load solved.json"><br>
+<input id="find" type="search" placeholder="Search a problem, press Enter" aria-label="Search problems"><br>
+<select id="sel" aria-label="Choose a topic"></select>
+<div id="diff"><button class="Easy" aria-pressed="true">Easy</button> <button class="Medium" aria-pressed="true">Medium</button> <button class="Hard" aria-pressed="true">Hard</button></div>
+<button id="save" style="float:none">Save image</button>
+<div>Drag to rotate, scroll to zoom.</div></header>
+<aside id="panel" hidden><button id="close">Close</button><h2 id="t"></h2><ul id="list"></ul></aside>
+<script>
+const $=id=>document.getElementById(id),c=$('c'),x=c.getContext('2d');
+const COL={Easy:'#4fd6c0',Medium:'#ffc457',Hard:'#ff7b8f'};
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,ry=.6,rx=.65,zoom=1,data=[],hubs=[],dots=[],sel=null,hover=null,down=false,moved=0,pinch=0;
+const pts=new Map();
+// spiral galaxy: background stars along three arms
+const off=new Set(),gauss=()=>Math.random()+Math.random()+Math.random()-1.5;
+function arm(r,i){const a=i%3*2.0944+2.4*Math.log((r+20)/40);return {x:Math.cos(a)*r,y:0,z:Math.sin(a)*r}}
+function star(i,n){
+ const core=i<n*.22,r=core?Math.abs(gauss())*75:30+Math.pow(Math.random(),1.2)*390,q=arm(r,i),loose=i%5===0;
+ const j=core?20:loose?55:7+r*.07;
+ return {x:q.x+gauss()*j,y:gauss()*(core?34:12),z:q.z+gauss()*j,o:Math.random()*7,size:Math.random()<.015?2.2:.5+Math.random()*.7,
+  col:core||r<110?['#ffdca8','#ffc37a','#fff1d6'][i%3]:['#a9c8ff','#cfe0ff','#ffffff','#8fb2ff','#ffd2a1'][i%5]};
+}
+const stars=Array.from({length:6000},(_,i)=>star(i,6000));
+const clouds=Array.from({length:150},(_,i)=>{const r=80+Math.random()*290,q=arm(r,i),dust=i%3===0;
+ return {x:q.x+gauss()*18+(dust?14:0),y:gauss()*6,z:q.z+gauss()*18,dust,r:14+Math.random()*24,col:dust?'#0a050c':i%7===1?'#ff5fa2':'#3f6dff'}});
+function build(){
+ const count={};data.forEach(p=>p.tags.forEach(t=>count[t]=(count[t]||0)+1));
+ const names=Object.keys(count).sort((a,b)=>count[b]-count[a]),n=names.length;
+ const map={};
+ hubs=names.map((name,i)=>{const r=75+285*Math.sqrt((i+.5)/n);return map[name]={name,n:count[name],...arm(r,i),y:gauss()*14}});
+ dots=data.map((p,i)=>{
+  const tags=p.tags.map(t=>map[t]).sort((a,b)=>a.n-b.n),h=tags[0]||{x:0,y:0,z:0};
+  return {p,tags,h,r:12+Math.random()*34,o:Math.random()*6.28,v:.00012+Math.random()*.00025,y0:gauss()*16};
+ });
+ $('sel').innerHTML='';$('sel').add(new Option('Jump to a topic',''));
+ hubs.forEach((h,i)=>$('sel').add(new Option(h.name+' ('+h.n+')',i)));
+ const d=k=>data.filter(p=>p.difficulty===k).length;
+ $('stat').innerHTML=`${data.length} solved: <span class="Easy">${d('Easy')} easy</span>, <span class="Medium">${d('Medium')} medium</span>, <span class="Hard">${d('Hard')} hard</span>`;
+ choose(null);
+}
+function proj(q,dy=0){
+ const cy=Math.cos(ry),sy=Math.sin(ry),cx=Math.cos(rx),sx=Math.sin(rx);
+ const X=q.x*cy+q.z*sy,z=q.z*cy-q.x*sy,Y=(q.y+dy)*cx-z*sx,Z=(q.y+dy)*sx+z*cx;
+ const s=900/(900+Z),k=s*zoom*Math.min(W/820,H/520);
+ return {X:W/2+X*k,Y:H/2+Y*k,s:s*zoom,a:Math.max(.2,Math.min(1,.65-Z/480))};
+}
+function circle(q,r,color,a,glow){
+ x.globalAlpha=a;x.fillStyle=color;x.shadowColor=color;x.shadowBlur=glow;
+ x.beginPath();x.arc(q.X,q.Y,r,0,7);x.fill();x.shadowBlur=0;
+}
+const linked=d=>!off.has(d.p.difficulty)&&(!sel||d===sel||d.tags.includes(sel));
+const onHub=h=>!sel||h===sel||(sel.tags&&sel.tags.includes(h));
+function glow(q,r,stops){
+ const g=x.createRadialGradient(q.X,q.Y,0,q.X,q.Y,r);stops.forEach((c,i)=>g.addColorStop(i/(stops.length-1),c));
+ x.fillStyle=g;x.beginPath();x.arc(q.X,q.Y,r,0,7);x.fill();
+}
+function frame(t){
+ if(!still&&!down&&!sel&&!hover)ry+=.0025;
+ x.clearRect(0,0,W,H);
+ const mid=proj({x:0,y:0,z:0}),unit=mid.s*Math.min(W/820,H/520),T=still?0:t;
+ x.globalCompositeOperation='lighter';x.globalAlpha=1;
+ glow(mid,230*unit*(1+Math.sin(T/1400)*.04),['#ffd9a066','#b05cff26','#00000000']);
+ clouds.forEach(q=>{const s=proj(q);x.globalCompositeOperation=q.dust?'source-over':'lighter';x.globalAlpha=q.dust?.35:.13;glow(s,q.r*unit*s.s/mid.s,[q.col,q.col+'00'])});
+ x.globalCompositeOperation='lighter';
+ stars.forEach(q=>{const s=proj(q),z=q.size*s.s;x.globalAlpha=s.a*(.6+.3*Math.sin(T/700+q.o));x.fillStyle=q.col;x.fillRect(s.X,s.Y,z,z)});
+ x.globalAlpha=1;glow(mid,70*unit,['#ffffffee','#ffd38a99','#ff8a5c00']);
+ x.globalCompositeOperation='source-over';
+ dots.forEach(d=>{if(d!==hover){const a=d.o+T*d.v;d.x=d.h.x+Math.cos(a)*d.r;d.z=d.h.z+Math.sin(a)*d.r;d.y=d.h.y+d.y0}d.s=proj(d)});
+ hubs.forEach(h=>h.s=proj(h));
+ x.lineWidth=1;x.strokeStyle='#cfc6ff';
+ dots.forEach(d=>{
+  const list=sel?(linked(d)?(sel.tags?d.tags:[sel]):[]):d.tags.slice(0,1);
+  list.forEach(h=>{if(off.has(d.p.difficulty))return;x.globalAlpha=(sel?.5:.08)*d.s.a;x.beginPath();x.moveTo(d.s.X,d.s.Y);x.lineTo(h.s.X,h.s.Y);x.stroke()});
+ });
+ dots.forEach(d=>circle(d.s,(d===hover||d===sel?7:3.6)*d.s.s,COL[d.p.difficulty]||'#fff',linked(d)?d.s.a:.08,linked(d)?10:0));
+ hubs.forEach(h=>circle(h.s,(3+Math.sqrt(h.n)*.8)*h.s.s,'#fff',onHub(h)?h.s.a:.1,14));
+ x.textAlign='center';x.font='13px "Bricolage Grotesque",sans-serif';
+ const boxes=[];
+ [hover,sel,...hubs].forEach((h,i)=>{
+  if(!h||(i>1&&(h===hover||h===sel||!onHub(h)||h.s.a<.7)))return;
+  const text=h.p?h.p.title:h.name+' '+h.n,w=x.measureText(text).width+8,X=h.s.X,Y=h.s.Y-14;
+  if(i>1&&boxes.some(b=>Math.abs(b.X-X)<(b.w+w)/2&&Math.abs(b.Y-Y)<17))return;
+  boxes.push({X,Y,w});x.globalAlpha=i<2?1:h.s.a;x.lineWidth=4;x.strokeStyle='#0a0718';x.strokeText(text,X,Y);x.fillStyle='#fff';x.fillText(text,X,Y);
+ });
+ x.globalAlpha=1;requestAnimationFrame(frame);
+}
+function choose(o){
+ sel=o;$('panel').hidden=!o;if(!o){$('sel').value='';return}
+ const ps=o.p?[o.p]:data.filter(p=>p.tags.includes(o.name)&&!off.has(p.difficulty));
+ $('t').textContent=o.p?o.p.title:o.name+', '+ps.length+' shown';$('list').innerHTML='';
+ ps.forEach(p=>{const li=document.createElement('li'),a=document.createElement('a');a.className=p.difficulty;a.textContent=p.id+'. '+p.title;a.href='https://leetcode.com/problems/'+encodeURIComponent(p.slug)+'/';a.target='_blank';li.append(a);$('list').append(li)});
+ if(o.p){const li=document.createElement('li');li.textContent='Topics: '+o.p.tags.join(', ');$('list').append(li)}
+}
+function at(e){
+ let best=null,m=14;
+ [...hubs,...dots.filter(d=>!off.has(d.p.difficulty))].forEach(o=>{if(!o.s)return;const d=Math.hypot(o.s.X-e.clientX,o.s.Y-e.clientY);if(d<m){m=d;best=o}});
+ return best;
+}
+const zoomBy=k=>zoom=Math.max(.5,Math.min(3,zoom*k));
+c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);pts.set(e.pointerId,e);if(pts.size===1)moved=0;down=true;pinch=0};
+c.onpointermove=e=>{
+ const last=pts.get(e.pointerId);
+ if(!last){hover=at(e);c.style.cursor=hover?'pointer':'grab';return}
+ pts.set(e.pointerId,e);
+ if(pts.size===2){const[a,b]=[...pts.values()],d=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY);if(pinch)zoomBy(d/pinch);pinch=d;moved=99;return}
+ const dx=e.clientX-last.clientX,dy=e.clientY-last.clientY;moved+=Math.abs(dx)+Math.abs(dy);
+ ry+=dx*.006;rx=Math.max(-1.2,Math.min(1.2,rx-dy*.006));
+};
+c.onpointerup=c.onpointercancel=e=>{pts.delete(e.pointerId);down=pts.size>0;if(!down){hover=null;if(e.type==='pointerup'&&moved<6)choose(at(e))}};
+c.onwheel=e=>{e.preventDefault();zoomBy(e.deltaY<0?1.1:.9)};
+c.onkeydown=e=>{const k={ArrowLeft:[-.1,0],ArrowRight:[.1,0],ArrowUp:[0,.1],ArrowDown:[0,-.1]}[e.key];if(k){ry+=k[0];rx+=k[1]}};
+$('diff').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.textContent;off.has(k)?off.delete(k):off.add(k);b.setAttribute('aria-pressed',!off.has(k));choose(sel&&sel.p&&off.has(sel.p.difficulty)?null:sel)};
+$('close').onclick=()=>choose(null);
+$('sel').onchange=e=>choose(hubs[e.target.value]||null);
+$('file').onchange=async e=>{
+ try{const d=JSON.parse(await e.target.files[0].text());if(!d.length||!d.every(p=>Array.isArray(p.tags)))throw 0;data=d;build();try{localStorage.setItem('solved',JSON.stringify(d))}catch{}}
+ catch{$('stat').textContent='That file could not be read. Choose the solved.json made by the script.'}
+};
+function size(){const r=devicePixelRatio||1;W=innerWidth;H=innerHeight;c.width=W*r;c.height=H*r;x.setTransform(r,0,0,r,0,0)}
+onresize=size;size();
+try{const d=JSON.parse(localStorage.getItem('solved'));if(d){data=d;build()}}catch{}
+requestAnimationFrame(frame);
+$('find').onkeydown=e=>{if(e.key!=='Enter')return;const q=e.target.value.trim().toLowerCase();if(!q)return;
+ const d=dots.find(d=>String(d.p.id)===q)||dots.find(d=>d.p.title.toLowerCase().includes(q));
+ if(!d)return $('stat').textContent='No solved problem matches “'+q+'”.';
+ off.delete(d.p.difficulty);document.querySelectorAll('#diff button').forEach(b=>b.setAttribute('aria-pressed',!off.has(b.textContent)));choose(d)};
+$('save').onclick=()=>{const o=document.createElement('canvas');o.width=c.width;o.height=c.height;const k=o.getContext('2d');k.fillStyle='#07051a';k.fillRect(0,0,o.width,o.height);k.drawImage(c,0,0);const a=document.createElement('a');a.href=o.toDataURL();a.download='leetcode-galaxy.png';a.click()};
+fetch('solved.json').then(r=>r.ok?r.json():null).then(d=>{if(d){data=d;build()}}).catch(()=>{});
+</script></body></html>
