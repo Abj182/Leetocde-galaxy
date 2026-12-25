@@ -1,0 +1,2529 @@
+[
+ {
+  "id": "1",
+  "title": "Two Sum",
+  "slug": "two-sum",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
+ },
+ {
+  "id": "4",
+  "title": "Median of Two Sorted Arrays",
+  "slug": "median-of-two-sorted-arrays",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Divide and Conquer"
+  ]
+ },
+ {
+  "id": "9",
+  "title": "Palindrome Number",
+  "slug": "palindrome-number",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ {
+  "id": "11",
+  "title": "Container With Most Water",
+  "slug": "container-with-most-water",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy"
+  ]
+ },
+ {
+  "id": "14",
+  "title": "Longest Common Prefix",
+  "slug": "longest-common-prefix",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Trie"
+  ]
+ },
+ {
+  "id": "26",
+  "title": "Remove Duplicates from Sorted Array",
+  "slug": "remove-duplicates-from-sorted-array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
+ },
+ {
+  "id": "27",
+  "title": "Remove Element",
+  "slug": "remove-element",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
+ },
+ {
+  "id": "38",
+  "title": "Count and Say",
+  "slug": "count-and-say",
+  "difficulty": "Medium",
+  "tags": [
+   "String"
+  ]
+ },
+ {
+  "id": "66",
+  "title": "Plus One",
+  "slug": "plus-one",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ {
+  "id": "67",
+  "title": "Add Binary",
+  "slug": "add-binary",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String",
+   "Bit Manipulation",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "85",
+  "title": "Maximal Rectangle",
+  "slug": "maximal-rectangle",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Stack",
+   "Matrix",
+   "Monotonic Stack"
+  ]
+ },
+ {
+  "id": "102",
+  "title": "Binary Tree Level Order Traversal",
+  "slug": "binary-tree-level-order-traversal",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "104",
+  "title": "Maximum Depth of Binary Tree",
+  "slug": "maximum-depth-of-binary-tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "110",
+  "title": "Balanced Binary Tree",
+  "slug": "balanced-binary-tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "151",
+  "title": "Reverse Words in a String",
+  "slug": "reverse-words-in-a-string",
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ {
+  "id": "169",
+  "title": "Majority Element",
+  "slug": "majority-element",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Sorting",
+   "Counting",
+   "Boyer\u2013Moore Majority Vote Algorithm"
+  ]
+ },
+ {
+  "id": "190",
+  "title": "Reverse Bits",
+  "slug": "reverse-bits",
+  "difficulty": "Easy",
+  "tags": [
+   "Divide and Conquer",
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "199",
+  "title": "Binary Tree Right Side View",
+  "slug": "binary-tree-right-side-view",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "206",
+  "title": "Reverse Linked List",
+  "slug": "reverse-linked-list",
+  "difficulty": "Easy",
+  "tags": [
+   "Linked List",
+   "Recursion"
+  ]
+ },
+ {
+  "id": "238",
+  "title": "Product of Array Except Self",
+  "slug": "product-of-array-except-self",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "283",
+  "title": "Move Zeroes",
+  "slug": "move-zeroes",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers"
+  ]
+ },
+ {
+  "id": "334",
+  "title": "Increasing Triplet Subsequence",
+  "slug": "increasing-triplet-subsequence",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Longest Increasing Subsequence"
+  ]
+ },
+ {
+  "id": "345",
+  "title": "Reverse Vowels of a String",
+  "slug": "reverse-vowels-of-a-string",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ {
+  "id": "374",
+  "title": "Guess Number Higher or Lower",
+  "slug": "guess-number-higher-or-lower",
+  "difficulty": "Easy",
+  "tags": [
+   "Binary Search",
+   "Interactive"
+  ]
+ },
+ {
+  "id": "392",
+  "title": "Is Subsequence",
+  "slug": "is-subsequence",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ {
+  "id": "394",
+  "title": "Decode String",
+  "slug": "decode-string",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Recursion"
+  ]
+ },
+ {
+  "id": "401",
+  "title": "Binary Watch",
+  "slug": "binary-watch",
+  "difficulty": "Easy",
+  "tags": [
+   "Backtracking",
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "407",
+  "title": "Trapping Rain Water II",
+  "slug": "trapping-rain-water-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Breadth-First Search",
+   "Heap (Priority Queue)",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "417",
+  "title": "Pacific Atlantic Water Flow",
+  "slug": "pacific-atlantic-water-flow",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "443",
+  "title": "String Compression",
+  "slug": "string-compression",
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ {
+  "id": "450",
+  "title": "Delete Node in a BST",
+  "slug": "delete-node-in-a-bst",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "474",
+  "title": "Ones and Zeroes",
+  "slug": "ones-and-zeroes",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming",
+   "Knapsack Problem",
+   "0-1 Knapsack"
+  ]
+ },
+ {
+  "id": "485",
+  "title": "Max Consecutive Ones",
+  "slug": "max-consecutive-ones",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "498",
+  "title": "Diagonal Traverse",
+  "slug": "diagonal-traverse",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "605",
+  "title": "Can Place Flowers",
+  "slug": "can-place-flowers",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ {
+  "id": "643",
+  "title": "Maximum Average Subarray I",
+  "slug": "maximum-average-subarray-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sliding Window"
+  ]
+ },
+ {
+  "id": "645",
+  "title": "Set Mismatch",
+  "slug": "set-mismatch",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Bit Manipulation",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "649",
+  "title": "Dota2 Senate",
+  "slug": "dota2-senate",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Greedy",
+   "Queue"
+  ]
+ },
+ {
+  "id": "679",
+  "title": "24 Game",
+  "slug": "24-game",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Backtracking"
+  ]
+ },
+ {
+  "id": "693",
+  "title": "Binary Number with Alternating Bits",
+  "slug": "binary-number-with-alternating-bits",
+  "difficulty": "Easy",
+  "tags": [
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "696",
+  "title": "Count Binary Substrings",
+  "slug": "count-binary-substrings",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ {
+  "id": "700",
+  "title": "Search in a Binary Search Tree",
+  "slug": "search-in-a-binary-search-tree",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "712",
+  "title": "Minimum ASCII Delete Sum for Two Strings",
+  "slug": "minimum-ascii-delete-sum-for-two-strings",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Longest Common Subsequence"
+  ]
+ },
+ {
+  "id": "717",
+  "title": "1-bit and 2-bit Characters",
+  "slug": "1-bit-and-2-bit-characters",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "724",
+  "title": "Find Pivot Index",
+  "slug": "find-pivot-index",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "735",
+  "title": "Asteroid Collision",
+  "slug": "asteroid-collision",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Stack",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "744",
+  "title": "Find Smallest Letter Greater Than Target",
+  "slug": "find-smallest-letter-greater-than-target",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ {
+  "id": "756",
+  "title": "Pyramid Transition Matrix",
+  "slug": "pyramid-transition-matrix",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Backtracking",
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "757",
+  "title": "Set Intersection Size At Least Two",
+  "slug": "set-intersection-size-at-least-two",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "761",
+  "title": "Special Binary String",
+  "slug": "special-binary-string",
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Divide and Conquer",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "762",
+  "title": "Prime Number of Set Bits in Binary Representation",
+  "slug": "prime-number-of-set-bits-in-binary-representation",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Bit Manipulation",
+   "Primality Test"
+  ]
+ },
+ {
+  "id": "778",
+  "title": "Swim in Rising Water",
+  "slug": "swim-in-rising-water",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Minimax",
+   "Heap (Priority Queue)",
+   "Matrix",
+   "Dijkstra's Algorithm"
+  ]
+ },
+ {
+  "id": "781",
+  "title": "Rabbits in Forest",
+  "slug": "rabbits-in-forest",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Greedy"
+  ]
+ },
+ {
+  "id": "799",
+  "title": "Champagne Tower",
+  "slug": "champagne-tower",
+  "difficulty": "Medium",
+  "tags": [
+   "Dynamic Programming"
+  ]
+ },
+ {
+  "id": "838",
+  "title": "Push Dominoes",
+  "slug": "push-dominoes",
+  "difficulty": "Medium",
+  "tags": [
+   "Two Pointers",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ {
+  "id": "840",
+  "title": "Magic Squares In Grid",
+  "slug": "magic-squares-in-grid",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "865",
+  "title": "Smallest Subtree with all the Deepest Nodes",
+  "slug": "smallest-subtree-with-all-the-deepest-nodes",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree",
+   "Binary Lifting",
+   "Lowest Common Ancestor",
+   "DP on Trees"
+  ]
+ },
+ {
+  "id": "868",
+  "title": "Binary Gap",
+  "slug": "binary-gap",
+  "difficulty": "Easy",
+  "tags": [
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "872",
+  "title": "Leaf-Similar Trees",
+  "slug": "leaf-similar-trees",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "933",
+  "title": "Number of Recent Calls",
+  "slug": "number-of-recent-calls",
+  "difficulty": "Easy",
+  "tags": [
+   "Design",
+   "Queue",
+   "Data Stream"
+  ]
+ },
+ {
+  "id": "944",
+  "title": "Delete Columns to Make Sorted",
+  "slug": "delete-columns-to-make-sorted",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Longest Increasing Subsequence"
+  ]
+ },
+ {
+  "id": "955",
+  "title": "Delete Columns to Make Sorted II",
+  "slug": "delete-columns-to-make-sorted-ii",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Greedy"
+  ]
+ },
+ {
+  "id": "960",
+  "title": "Delete Columns to Make Sorted III",
+  "slug": "delete-columns-to-make-sorted-iii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ {
+  "id": "961",
+  "title": "N-Repeated Element in Size 2N Array",
+  "slug": "n-repeated-element-in-size-2n-array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Pigeonhole Principle"
+  ]
+ },
+ {
+  "id": "1004",
+  "title": "Max Consecutive Ones III",
+  "slug": "max-consecutive-ones-iii",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "1007",
+  "title": "Minimum Domino Rotations For Equal Row",
+  "slug": "minimum-domino-rotations-for-equal-row",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy"
+  ]
+ },
+ {
+  "id": "1015",
+  "title": "Smallest Integer Divisible by K",
+  "slug": "smallest-integer-divisible-by-k",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "Pigeonhole Principle"
+  ]
+ },
+ {
+  "id": "1018",
+  "title": "Binary Prefix Divisible By 5",
+  "slug": "binary-prefix-divisible-by-5",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "1022",
+  "title": "Sum of Root To Leaf Binary Numbers",
+  "slug": "sum-of-root-to-leaf-binary-numbers",
+  "difficulty": "Easy",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "1071",
+  "title": "Greatest Common Divisor of Strings",
+  "slug": "greatest-common-divisor-of-strings",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "String",
+   "Euclidean Algorithm",
+   "Greatest Common Divisor"
+  ]
+ },
+ {
+  "id": "1161",
+  "title": "Maximum Level Sum of a Binary Tree",
+  "slug": "maximum-level-sum-of-a-binary-tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "1200",
+  "title": "Minimum Absolute Difference",
+  "slug": "minimum-absolute-difference",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "1207",
+  "title": "Unique Number of Occurrences",
+  "slug": "unique-number-of-occurrences",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
+ },
+ {
+  "id": "1262",
+  "title": "Greatest Sum Divisible by Three",
+  "slug": "greatest-sum-divisible-by-three",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "1266",
+  "title": "Minimum Time Visiting All Points",
+  "slug": "minimum-time-visiting-all-points",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math",
+   "Geometry"
+  ]
+ },
+ {
+  "id": "1277",
+  "title": "Count Square Submatrices with All Ones",
+  "slug": "count-square-submatrices-with-all-ones",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "1292",
+  "title": "Maximum Side Length of a Square with Sum Less than or Equal to Threshold",
+  "slug": "maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "1295",
+  "title": "Find Numbers with Even Number of Digits",
+  "slug": "find-numbers-with-even-number-of-digits",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ {
+  "id": "1339",
+  "title": "Maximum Product of Splitted Binary Tree",
+  "slug": "maximum-product-of-splitted-binary-tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "1351",
+  "title": "Count Negative Numbers in a Sorted Matrix",
+  "slug": "count-negative-numbers-in-a-sorted-matrix",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "1356",
+  "title": "Sort Integers by The Number of 1 Bits",
+  "slug": "sort-integers-by-the-number-of-1-bits",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Bit Manipulation",
+   "Sorting",
+   "Counting"
+  ]
+ },
+ {
+  "id": "1382",
+  "title": "Balance a Binary Search Tree",
+  "slug": "balance-a-binary-search-tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Divide and Conquer",
+   "Greedy",
+   "Tree",
+   "Depth-First Search",
+   "Binary Search Tree",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "1390",
+  "title": "Four Divisors",
+  "slug": "four-divisors",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Prime Factorization",
+   "Sieve Theory"
+  ]
+ },
+ {
+  "id": "1404",
+  "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+  "slug": "number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Bit Manipulation",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "1411",
+  "title": "Number of Ways to Paint N \u00d7 3 Grid",
+  "slug": "number-of-ways-to-paint-n-3-grid",
+  "difficulty": "Hard",
+  "tags": [
+   "Dynamic Programming",
+   "Graph Coloring"
+  ]
+ },
+ {
+  "id": "1431",
+  "title": "Kids With the Greatest Number of Candies",
+  "slug": "kids-with-the-greatest-number-of-candies",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "1437",
+  "title": "Check If All 1's Are at Least Length K Places Away",
+  "slug": "check-if-all-1s-are-at-least-length-k-places-away",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "1448",
+  "title": "Count Good Nodes in Binary Tree",
+  "slug": "count-good-nodes-in-binary-tree",
+  "difficulty": "Medium",
+  "tags": [
+   "Tree",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Binary Tree"
+  ]
+ },
+ {
+  "id": "1456",
+  "title": "Maximum Number of Vowels in a Substring of Given Length",
+  "slug": "maximum-number-of-vowels-in-a-substring-of-given-length",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Sliding Window"
+  ]
+ },
+ {
+  "id": "1458",
+  "title": "Max Dot Product of Two Subsequences",
+  "slug": "max-dot-product-of-two-subsequences",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Longest Common Subsequence"
+  ]
+ },
+ {
+  "id": "1461",
+  "title": "Check If a String Contains All Binary Codes of Size K",
+  "slug": "check-if-a-string-contains-all-binary-codes-of-size-k",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Bit Manipulation",
+   "Rolling Hash",
+   "Hash Function",
+   "Directed Acyclic Graph"
+  ]
+ },
+ {
+  "id": "1470",
+  "title": "Shuffle the Array",
+  "slug": "shuffle-the-array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "1488",
+  "title": "Avoid Flood in The City",
+  "slug": "avoid-flood-in-the-city",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Binary Search",
+   "Greedy",
+   "Heap (Priority Queue)"
+  ]
+ },
+ {
+  "id": "1493",
+  "title": "Longest Subarray of 1's After Deleting One Element",
+  "slug": "longest-subarray-of-1s-after-deleting-one-element",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Sliding Window"
+  ]
+ },
+ {
+  "id": "1504",
+  "title": "Count Submatrices With All Ones",
+  "slug": "count-submatrices-with-all-ones",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Stack",
+   "Matrix",
+   "Monotonic Stack"
+  ]
+ },
+ {
+  "id": "1513",
+  "title": "Number of Substrings With Only 1s",
+  "slug": "number-of-substrings-with-only-1s",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "String"
+  ]
+ },
+ {
+  "id": "1518",
+  "title": "Water Bottles",
+  "slug": "water-bottles",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "1523",
+  "title": "Count Odd Numbers in an Interval Range",
+  "slug": "count-odd-numbers-in-an-interval-range",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ {
+  "id": "1526",
+  "title": "Minimum Number of Increments on Subarrays to Form a Target Array",
+  "slug": "minimum-number-of-increments-on-subarrays-to-form-a-target-array",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
+ },
+ {
+  "id": "1578",
+  "title": "Minimum Time to Make Rope Colorful",
+  "slug": "minimum-time-to-make-rope-colorful",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming",
+   "Greedy"
+  ]
+ },
+ {
+  "id": "1590",
+  "title": "Make Sum Divisible by P",
+  "slug": "make-sum-divisible-by-p",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "1594",
+  "title": "Maximum Non Negative Product in a Matrix",
+  "slug": "maximum-non-negative-product-in-a-matrix",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "1611",
+  "title": "Minimum One Bit Operations to Make Integers Zero",
+  "slug": "minimum-one-bit-operations-to-make-integers-zero",
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "Dynamic Programming",
+   "Bit Manipulation",
+   "Recursion",
+   "Memoization"
+  ]
+ },
+ {
+  "id": "1625",
+  "title": "Lexicographically Smallest String After Applying Operations",
+  "slug": "lexicographically-smallest-string-after-applying-operations",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "1653",
+  "title": "Minimum Deletions to Make String Balanced",
+  "slug": "minimum-deletions-to-make-string-balanced",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Stack"
+  ]
+ },
+ {
+  "id": "1657",
+  "title": "Determine if Two Strings Are Close",
+  "slug": "determine-if-two-strings-are-close",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Sorting",
+   "Counting"
+  ]
+ },
+ {
+  "id": "1679",
+  "title": "Max Number of K-Sum Pairs",
+  "slug": "max-number-of-k-sum-pairs",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Two Pointers",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "1716",
+  "title": "Calculate Money in Leetcode Bank",
+  "slug": "calculate-money-in-leetcode-bank",
+  "difficulty": "Easy",
+  "tags": [
+   "Math"
+  ]
+ },
+ {
+  "id": "1732",
+  "title": "Find the Highest Altitude",
+  "slug": "find-the-highest-altitude",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "1768",
+  "title": "Merge Strings Alternately",
+  "slug": "merge-strings-alternately",
+  "difficulty": "Easy",
+  "tags": [
+   "Two Pointers",
+   "String"
+  ]
+ },
+ {
+  "id": "1877",
+  "title": "Minimize Maximum Pair Sum in Array",
+  "slug": "minimize-maximum-pair-sum-in-array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "1886",
+  "title": "Determine Whether Matrix Can Be Obtained By Rotation",
+  "slug": "determine-whether-matrix-can-be-obtained-by-rotation",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "1895",
+  "title": "Largest Magic Square",
+  "slug": "largest-magic-square",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "1925",
+  "title": "Count Square Sum Triples",
+  "slug": "count-square-sum-triples",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "1929",
+  "title": "Concatenation of Array",
+  "slug": "concatenation-of-array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "1930",
+  "title": "Unique Length-3 Palindromic Subsequences",
+  "slug": "unique-length-3-palindromic-subsequences",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Bit Manipulation",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "1970",
+  "title": "Last Day Where You Can Still Cross",
+  "slug": "last-day-where-you-can-still-cross",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "1975",
+  "title": "Maximum Matrix Sum",
+  "slug": "maximum-matrix-sum",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "1984",
+  "title": "Minimum Difference Between Highest and Lowest of K Scores",
+  "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sliding Window",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "2011",
+  "title": "Final Value of Variable After Performing Operations",
+  "slug": "final-value-of-variable-after-performing-operations",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "String",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2043",
+  "title": "Simple Bank System",
+  "slug": "simple-bank-system",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Design",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2048",
+  "title": "Next Greater Numerically Balanced Number",
+  "slug": "next-greater-numerically-balanced-number",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "Math",
+   "Backtracking",
+   "Counting",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "2054",
+  "title": "Two Best Non-Overlapping Events",
+  "slug": "two-best-non-overlapping-events",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Dynamic Programming",
+   "Sorting",
+   "Heap (Priority Queue)"
+  ]
+ },
+ {
+  "id": "2071",
+  "title": "Maximum Number of Tasks You Can Assign",
+  "slug": "maximum-number-of-tasks-you-can-assign",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Greedy",
+   "Queue",
+   "Sorting",
+   "Monotonic Queue"
+  ]
+ },
+ {
+  "id": "2092",
+  "title": "Find All People With Secret",
+  "slug": "find-all-people-with-secret",
+  "difficulty": "Hard",
+  "tags": [
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "2095",
+  "title": "Delete the Middle Node of a Linked List",
+  "slug": "delete-the-middle-node-of-a-linked-list",
+  "difficulty": "Medium",
+  "tags": [
+   "Linked List",
+   "Two Pointers"
+  ]
+ },
+ {
+  "id": "2110",
+  "title": "Number of Smooth Descent Periods of a Stock",
+  "slug": "number-of-smooth-descent-periods-of-a-stock",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Two Pointers",
+   "Dynamic Programming",
+   "Sliding Window"
+  ]
+ },
+ {
+  "id": "2125",
+  "title": "Number of Laser Beams in a Bank",
+  "slug": "number-of-laser-beams-in-a-bank",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "String",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "2141",
+  "title": "Maximum Running Time of N Computers",
+  "slug": "maximum-running-time-of-n-computers",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "2147",
+  "title": "Number of Ways to Divide a Long Corridor",
+  "slug": "number-of-ways-to-divide-a-long-corridor",
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "String",
+   "Dynamic Programming"
+  ]
+ },
+ {
+  "id": "2154",
+  "title": "Keep Multiplying Found Values by Two",
+  "slug": "keep-multiplying-found-values-by-two",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2169",
+  "title": "Count Operations to Obtain Zero",
+  "slug": "count-operations-to-obtain-zero",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2176",
+  "title": "Count Equal and Divisible Pairs in an Array",
+  "slug": "count-equal-and-divisible-pairs-in-an-array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "2179",
+  "title": "Count Good Triplets in an Array",
+  "slug": "count-good-triplets-in-an-array",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Divide and Conquer",
+   "Binary Indexed Tree",
+   "Segment Tree",
+   "Merge Sort",
+   "Ordered Set"
+  ]
+ },
+ {
+  "id": "2211",
+  "title": "Count Collisions on a Road",
+  "slug": "count-collisions-on-a-road",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2213",
+  "title": "Longest Substring of One Repeating Character",
+  "slug": "longest-substring-of-one-repeating-character",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Segment Tree",
+   "Ordered Set"
+  ]
+ },
+ {
+  "id": "2215",
+  "title": "Find the Difference of Two Arrays",
+  "slug": "find-the-difference-of-two-arrays",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table"
+  ]
+ },
+ {
+  "id": "2257",
+  "title": "Count Unguarded Cells in the Grid",
+  "slug": "count-unguarded-cells-in-the-grid",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2273",
+  "title": "Find Resultant Array After Removing Anagrams",
+  "slug": "find-resultant-array-after-removing-anagrams",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "2300",
+  "title": "Successful Pairs of Spells and Potions",
+  "slug": "successful-pairs-of-spells-and-potions",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "2302",
+  "title": "Count Subarrays With Score Less Than K",
+  "slug": "count-subarrays-with-score-less-than-k",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "2352",
+  "title": "Equal Row and Column Pairs",
+  "slug": "equal-row-and-column-pairs",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Matrix",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2390",
+  "title": "Removing Stars From a String",
+  "slug": "removing-stars-from-a-string",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Stack",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2402",
+  "title": "Meeting Rooms III",
+  "slug": "meeting-rooms-iii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting",
+   "Heap (Priority Queue)",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "2435",
+  "title": "Paths in Matrix Whose Sum Is Divisible by K",
+  "slug": "paths-in-matrix-whose-sum-is-divisible-by-k",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "2483",
+  "title": "Minimum Penalty for a Shop",
+  "slug": "minimum-penalty-for-a-shop",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "2528",
+  "title": "Maximize the Minimum Powered City",
+  "slug": "maximize-the-minimum-powered-city",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Greedy",
+   "Queue",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "2536",
+  "title": "Increment Submatrices by One",
+  "slug": "increment-submatrices-by-one",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "2563",
+  "title": "Count the Number of Fair Pairs",
+  "slug": "count-the-number-of-fair-pairs",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Binary Search",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "2598",
+  "title": "Smallest Missing Non-negative Integer After Operations",
+  "slug": "smallest-missing-non-negative-integer-after-operations",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Greedy"
+  ]
+ },
+ {
+  "id": "2654",
+  "title": "Minimum Number of Operations to Make All Array Elements Equal to 1",
+  "slug": "minimum-number-of-operations-to-make-all-array-elements-equal-to-1",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Number Theory",
+   "Euclidean Algorithm",
+   "Greatest Common Divisor"
+  ]
+ },
+ {
+  "id": "2872",
+  "title": "Maximum Number of K-Divisible Components",
+  "slug": "maximum-number-of-k-divisible-components",
+  "difficulty": "Hard",
+  "tags": [
+   "Tree",
+   "Depth-First Search"
+  ]
+ },
+ {
+  "id": "2943",
+  "title": "Maximize Area of Square Hole in Grid",
+  "slug": "maximize-area-of-square-hole-in-grid",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "2962",
+  "title": "Count Subarrays Where Max Element Appears at Least K Times",
+  "slug": "count-subarrays-where-max-element-appears-at-least-k-times",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sliding Window"
+  ]
+ },
+ {
+  "id": "2975",
+  "title": "Maximum Square Area by Removing Fences From a Field",
+  "slug": "maximum-square-area-by-removing-fences-from-a-field",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "2976",
+  "title": "Minimum Cost to Convert String I",
+  "slug": "minimum-cost-to-convert-string-i",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "String",
+   "Graph Theory",
+   "Shortest Path"
+  ]
+ },
+ {
+  "id": "2977",
+  "title": "Minimum Cost to Convert String II",
+  "slug": "minimum-cost-to-convert-string-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "String",
+   "Dynamic Programming",
+   "Graph Theory",
+   "Trie",
+   "Shortest Path"
+  ]
+ },
+ {
+  "id": "3003",
+  "title": "Maximize the Number of Partitions After Operations",
+  "slug": "maximize-the-number-of-partitions-after-operations",
+  "difficulty": "Hard",
+  "tags": [
+   "String",
+   "Dynamic Programming",
+   "Bit Manipulation",
+   "Bitmask"
+  ]
+ },
+ {
+  "id": "3010",
+  "title": "Divide an Array Into Subarrays With Minimum Cost I",
+  "slug": "divide-an-array-into-subarrays-with-minimum-cost-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "3013",
+  "title": "Divide an Array Into Subarrays With Minimum Cost II",
+  "slug": "divide-an-array-into-subarrays-with-minimum-cost-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window",
+   "Heap (Priority Queue)"
+  ]
+ },
+ {
+  "id": "3047",
+  "title": "Find the Largest Area of Square Inside Two Rectangles",
+  "slug": "find-the-largest-area-of-square-inside-two-rectangles",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Geometry"
+  ]
+ },
+ {
+  "id": "3069",
+  "title": "Distribute Elements Into Two Arrays I",
+  "slug": "distribute-elements-into-two-arrays-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Two Pointers",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "3074",
+  "title": "Apple Redistribution into Boxes",
+  "slug": "apple-redistribution-into-boxes",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "3075",
+  "title": "Maximize Happiness of Selected Children",
+  "slug": "maximize-happiness-of-selected-children",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "3100",
+  "title": "Water Bottles II",
+  "slug": "water-bottles-ii",
+  "difficulty": "Medium",
+  "tags": [
+   "Math",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "3147",
+  "title": "Taking Maximum Energy From the Mystic Dungeon",
+  "slug": "taking-maximum-energy-from-the-mystic-dungeon",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3186",
+  "title": "Maximum Total Damage With Spell Casting",
+  "slug": "maximum-total-damage-with-spell-casting",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Two Pointers",
+   "Binary Search",
+   "Dynamic Programming",
+   "Sorting",
+   "Counting"
+  ]
+ },
+ {
+  "id": "3190",
+  "title": "Find Minimum Operations to Make All Elements Divisible by Three",
+  "slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ {
+  "id": "3195",
+  "title": "Find the Minimum Area to Cover All Ones I",
+  "slug": "find-the-minimum-area-to-cover-all-ones-i",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "3197",
+  "title": "Find the Minimum Area to Cover All Ones II",
+  "slug": "find-the-minimum-area-to-cover-all-ones-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Matrix",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "3217",
+  "title": "Delete Nodes From Linked List Present in Array",
+  "slug": "delete-nodes-from-linked-list-present-in-array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Linked List"
+  ]
+ },
+ {
+  "id": "3228",
+  "title": "Maximum Number of Operations to Move Ones to the End",
+  "slug": "maximum-number-of-operations-to-move-ones-to-the-end",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Greedy",
+   "Counting"
+  ]
+ },
+ {
+  "id": "3234",
+  "title": "Count the Number of Substrings With Dominant Ones",
+  "slug": "count-the-number-of-substrings-with-dominant-ones",
+  "difficulty": "Medium",
+  "tags": [
+   "String",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "3289",
+  "title": "The Two Sneaky Numbers of Digitville",
+  "slug": "the-two-sneaky-numbers-of-digitville",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math"
+  ]
+ },
+ {
+  "id": "3314",
+  "title": "Construct the Minimum Bitwise Array I",
+  "slug": "construct-the-minimum-bitwise-array-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "3315",
+  "title": "Construct the Minimum Bitwise Array II",
+  "slug": "construct-the-minimum-bitwise-array-ii",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "3318",
+  "title": "Find X-Sum of All K-Long Subarrays I",
+  "slug": "find-x-sum-of-all-k-long-subarrays-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window",
+   "Heap (Priority Queue)"
+  ]
+ },
+ {
+  "id": "3321",
+  "title": "Find X-Sum of All K-Long Subarrays II",
+  "slug": "find-x-sum-of-all-k-long-subarrays-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sliding Window",
+   "Heap (Priority Queue)"
+  ]
+ },
+ {
+  "id": "3343",
+  "title": "Count Number of Balanced Permutations",
+  "slug": "count-number-of-balanced-permutations",
+  "difficulty": "Hard",
+  "tags": [
+   "Math",
+   "String",
+   "Dynamic Programming",
+   "Combinatorics"
+  ]
+ },
+ {
+  "id": "3346",
+  "title": "Maximum Frequency of an Element After Performing Operations I",
+  "slug": "maximum-frequency-of-an-element-after-performing-operations-i",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Sorting",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3347",
+  "title": "Maximum Frequency of an Element After Performing Operations II",
+  "slug": "maximum-frequency-of-an-element-after-performing-operations-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Sorting",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3349",
+  "title": "Adjacent Increasing Subarrays Detection I",
+  "slug": "adjacent-increasing-subarrays-detection-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "3350",
+  "title": "Adjacent Increasing Subarrays Detection II",
+  "slug": "adjacent-increasing-subarrays-detection-ii",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ {
+  "id": "3354",
+  "title": "Make Array Elements Equal to Zero",
+  "slug": "make-array-elements-equal-to-zero",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3370",
+  "title": "Smallest Number With All Set Bits",
+  "slug": "smallest-number-with-all-set-bits",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "Bit Manipulation"
+  ]
+ },
+ {
+  "id": "3379",
+  "title": "Transformed Array",
+  "slug": "transformed-array",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "3381",
+  "title": "Maximum Subarray Sum With Length Divisible by K",
+  "slug": "maximum-subarray-sum-with-length-divisible-by-k",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3392",
+  "title": "Count Subarrays of Length Three With a Condition",
+  "slug": "count-subarrays-of-length-three-with-a-condition",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "3397",
+  "title": "Maximum Number of Distinct Elements After Operations",
+  "slug": "maximum-number-of-distinct-elements-after-operations",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Greedy",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "3432",
+  "title": "Count Partitions with Even Sum Difference",
+  "slug": "count-partitions-with-even-sum-difference",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3433",
+  "title": "Count Mentions Per User",
+  "slug": "count-mentions-per-user",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Sorting",
+   "Simulation"
+  ]
+ },
+ {
+  "id": "3446",
+  "title": "Sort Matrix by Diagonals",
+  "slug": "sort-matrix-by-diagonals",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sorting",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "3453",
+  "title": "Separate Squares I",
+  "slug": "separate-squares-i",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ {
+  "id": "3454",
+  "title": "Separate Squares II",
+  "slug": "separate-squares-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Segment Tree",
+   "Sweep Line"
+  ]
+ },
+ {
+  "id": "3459",
+  "title": "Length of Longest V-Shaped Diagonal Segment",
+  "slug": "length-of-longest-v-shaped-diagonal-segment",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Memoization",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "3461",
+  "title": "Check If Digits Are Equal in String After Operations I",
+  "slug": "check-if-digits-are-equal-in-string-after-operations-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Math",
+   "String",
+   "Simulation",
+   "Combinatorics",
+   "Number Theory"
+  ]
+ },
+ {
+  "id": "3494",
+  "title": "Find the Minimum Amount of Time to Brew Potions",
+  "slug": "find-the-minimum-amount-of-time-to-brew-potions",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Simulation",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3507",
+  "title": "Minimum Pair Removal to Sort Array I",
+  "slug": "minimum-pair-removal-to-sort-array-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Linked List",
+   "Heap (Priority Queue)",
+   "Simulation",
+   "Doubly-Linked List",
+   "Ordered Set"
+  ]
+ },
+ {
+  "id": "3510",
+  "title": "Minimum Pair Removal to Sort Array II",
+  "slug": "minimum-pair-removal-to-sort-array-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Linked List",
+   "Heap (Priority Queue)",
+   "Simulation",
+   "Doubly-Linked List",
+   "Ordered Set"
+  ]
+ },
+ {
+  "id": "3512",
+  "title": "Minimum Operations to Make Array Sum Divisible by K",
+  "slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Math"
+  ]
+ },
+ {
+  "id": "3531",
+  "title": "Count Covered Buildings",
+  "slug": "count-covered-buildings",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "3539",
+  "title": "Find Sum of Array Product of Magical Sequences",
+  "slug": "find-sum-of-array-product-of-magical-sequences",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Math",
+   "Dynamic Programming",
+   "Bit Manipulation",
+   "Combinatorics",
+   "Bitmask"
+  ]
+ },
+ {
+  "id": "3542",
+  "title": "Minimum Operations to Convert All Elements to Zero",
+  "slug": "minimum-operations-to-convert-all-elements-to-zero",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
+ },
+ {
+  "id": "3562",
+  "title": "Maximum Profit from Trading Stocks with Discounts",
+  "slug": "maximum-profit-from-trading-stocks-with-discounts",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Tree",
+   "Depth-First Search"
+  ]
+ },
+ {
+  "id": "3573",
+  "title": "Best Time to Buy and Sell Stock V",
+  "slug": "best-time-to-buy-and-sell-stock-v",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ {
+  "id": "3577",
+  "title": "Count the Number of Computer Unlocking Permutations",
+  "slug": "count-the-number-of-computer-unlocking-permutations",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Math",
+   "Brainteaser",
+   "Combinatorics"
+  ]
+ },
+ {
+  "id": "3578",
+  "title": "Count Partitions With Max-Min Difference at Most K",
+  "slug": "count-partitions-with-max-min-difference-at-most-k",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Queue",
+   "Sliding Window",
+   "Prefix Sum",
+   "Monotonic Queue"
+  ]
+ },
+ {
+  "id": "3583",
+  "title": "Count Special Triplets",
+  "slug": "count-special-triplets",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Counting"
+  ]
+ },
+ {
+  "id": "3606",
+  "title": "Coupon Code Validator",
+  "slug": "coupon-code-validator",
+  "difficulty": "Easy",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "String",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "3607",
+  "title": "Power Grid Maintenance",
+  "slug": "power-grid-maintenance",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Depth-First Search",
+   "Breadth-First Search",
+   "Union-Find",
+   "Graph Theory",
+   "Heap (Priority Queue)",
+   "Ordered Set"
+  ]
+ },
+ {
+  "id": "3623",
+  "title": "Count Number of Trapezoids I",
+  "slug": "count-number-of-trapezoids-i",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Geometry"
+  ]
+ },
+ {
+  "id": "3625",
+  "title": "Count Number of Trapezoids II",
+  "slug": "count-number-of-trapezoids-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Math",
+   "Geometry"
+  ]
+ },
+ {
+  "id": "3634",
+  "title": "Minimum Removals to Balance Array",
+  "slug": "minimum-removals-to-balance-array",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search",
+   "Sliding Window",
+   "Sorting"
+  ]
+ },
+ {
+  "id": "3637",
+  "title": "Trionic Array I",
+  "slug": "trionic-array-i",
+  "difficulty": "Easy",
+  "tags": [
+   "Array"
+  ]
+ },
+ {
+  "id": "3638",
+  "title": "Maximum Balanced Shipments",
+  "slug": "maximum-balanced-shipments",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Stack",
+   "Greedy",
+   "Monotonic Stack"
+  ]
+ },
+ {
+  "id": "3639",
+  "title": "Minimum Time to Activate String",
+  "slug": "minimum-time-to-activate-string",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Binary Search"
+  ]
+ },
+ {
+  "id": "3640",
+  "title": "Trionic Array II",
+  "slug": "trionic-array-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming"
+  ]
+ },
+ {
+  "id": "3650",
+  "title": "Minimum Cost Path with Edge Reversals",
+  "slug": "minimum-cost-path-with-edge-reversals",
+  "difficulty": "Medium",
+  "tags": [
+   "Graph Theory",
+   "Heap (Priority Queue)",
+   "Shortest Path"
+  ]
+ },
+ {
+  "id": "3651",
+  "title": "Minimum Cost Path with Teleportations",
+  "slug": "minimum-cost-path-with-teleportations",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Dynamic Programming",
+   "Matrix"
+  ]
+ },
+ {
+  "id": "3652",
+  "title": "Best Time to Buy and Sell Stock using Strategy",
+  "slug": "best-time-to-buy-and-sell-stock-using-strategy",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Sliding Window",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3713",
+  "title": "Longest Balanced Substring I",
+  "slug": "longest-balanced-substring-i",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Counting",
+   "Enumeration"
+  ]
+ },
+ {
+  "id": "3714",
+  "title": "Longest Balanced Substring II",
+  "slug": "longest-balanced-substring-ii",
+  "difficulty": "Medium",
+  "tags": [
+   "Hash Table",
+   "String",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3719",
+  "title": "Longest Balanced Subarray I",
+  "slug": "longest-balanced-subarray-i",
+  "difficulty": "Medium",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Segment Tree",
+   "Prefix Sum"
+  ]
+ },
+ {
+  "id": "3721",
+  "title": "Longest Balanced Subarray II",
+  "slug": "longest-balanced-subarray-ii",
+  "difficulty": "Hard",
+  "tags": [
+   "Array",
+   "Hash Table",
+   "Divide and Conquer",
+   "Segment Tree",
+   "Prefix Sum"
+  ]
+ }
+]
